@@ -21,7 +21,7 @@ Système 5-h34(d) :
     - Créatures à l’apparence d’arbre. Leur chef “Sylv 1 dur-If” « le Grand
     Monarque » et le préfet “Dimalou” «Gardien de la connaissance universel»
     ont réussit à canaliser l’énergie cosmique qui ont permis le développement
-    du système 5-h34(d). >Ils sont très appréciés (réciproquement) par les Nek-eaux
+    du système 5-h34(d). Ils sont très appréciés (réciproquement) par les Nek-eaux
 
 -----------------------------------------------------------------------------------
 
