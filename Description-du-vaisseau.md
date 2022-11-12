@@ -1,4 +1,4 @@
-Vaisseau type “Plugs” (Pretty Looking and Ultimately Glorious Ships)  manufacturé par l ”Organization Legaly Independent” ( l’OLI ) dans le but de sauver un maximum d’êtres humains de la  69<sup>e </sup> guerre d’autodestruction terrienne à échelle cosmique opposant l’”Unbound Strategic Alliance” ( USA ) et la “Joyful army of Protestants and Nutritionnists” ( JAPAN ).
+Vaisseau type “PLUGS” (Pretty Looking and Ultimately Glorious Ships)  manufacturé par l ”Organization Legaly Independent” ( l’OLI ) dans le but de sauver un maximum d’êtres humains de la  69<sup>e </sup> guerre d’autodestruction terrienne à échelle cosmique opposant l’”Unbound Strategic Alliance” ( USA ) et la “Joyful army of Protestants and Nutritionnists” ( JAPAN ).
 
 Il permet de stocker plus d’humains dans des pods cryogéniques (que le modèle “Geisha”) et de les faire entrer dans un état permettant de les transporter plus facilement vers leur nouvelle planète.
 
