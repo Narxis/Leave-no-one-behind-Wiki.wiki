@@ -3,7 +3,7 @@
 les fiches Joueurs Contiennent les informations liées aux personnages que les joueurs incarnent, ces informations sont :
 
 - Le nom
-- La race
+- [La race](https://github.com/Narxis/Leave-no-one-behind-Wiki/wiki/Les-races)
 - Les caractéristiques :
     
     - Combat
