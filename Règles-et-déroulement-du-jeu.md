@@ -16,7 +16,7 @@ Les joueurs doivent coopérer pour se poser sur une planète habitable pour sauv
 
 ### Déroulement de la partie :
 
-                                                                           1) à chaque tour une carte est révélée au milieu de l’écran du maitre du jeu.
+1) à chaque tour une carte est révélée au milieu de l’écran du maitre du jeu.
 
  Si c’est une carte évènement il la lit a voix haute et énonce les différents choix proposés par la carte. 
 
