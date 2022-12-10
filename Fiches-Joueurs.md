@@ -19,7 +19,7 @@ Les fiches sont créent en début de partie, chaque joueurs à une fiche, les st
 
 Seul la statistique de Moral est toujours à 100 en début de partie. C'est aussi la seule statistique qui va diminuer naturellement au cours de la partie, il est possible de remonter cette statistique mais elle ne peut pas dépasser 100.
 
-### utilisation : 
+### Utilisation : 
 
 Lors d'un évènement les joueurs devront effectuer des lancées de dés, et obtenir un score supérieur ou égal à 50, leur statistiques ont un impact sur les jets de dés.
 
