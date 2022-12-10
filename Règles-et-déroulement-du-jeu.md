@@ -74,14 +74,4 @@ Le jeux calcule le score des joueurs suivant plusieurs critères :
 
 Plus ces valeurs sont grandes plus le score est haut.
 
-***
-
-
-Carte:
-
-la carte suggère un choix aux joueurs qui doivent débattre pour décider de leurs actions,
-
-Le Mj décide de l’outcome et fait varier les stats du vaisseau si besoin avant de cliquer sur “Suivant” pour passer à l’évènement suivant
-
-La dernière carte est TOUJOURS une carte de planète pour que les joueurs puissent décider de s’y poser 
 
