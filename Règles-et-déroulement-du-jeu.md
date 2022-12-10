@@ -53,9 +53,9 @@ Si c’est une carte planète il la lit à voix haute et annonce le nombre de po
 
 ### Fin du jeu:
 
-Lorsque les joueurs se posent sur la planète qui hébergera l’humanité une succession de message sera affiché à l’écran. Le maitre du jeu doit les lire, ces messages décrivent la situation et les joueurs n’ont plus la possibilités d’interférer avec les évènements.
+La partie prends fin lorsque les joueurs se posent sur la planète qui hébergera l’humanité. Une succession de message sera affiché à l’écran, le maitre du jeu doit les lire, ces messages décrivent la situation et les joueurs n’ont plus la possibilités d’interférer avec les évènements.
 
-Le jeu va ensuite calculer le score des joueurs qui mettra fin à la partie. 
+Le jeu affiche ensuite le score des joueurs.
 
 
 ***
