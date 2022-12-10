@@ -5,7 +5,7 @@
 Les joueurs doivent coopérer pour se poser sur une planète habitable pour sauver l’humanité. 
 
 
-
+***
 
 ### Avant le jeu :
 
