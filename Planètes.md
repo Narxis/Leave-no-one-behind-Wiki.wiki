@@ -73,7 +73,7 @@ Les cartes Planètes sont des cartes spéciales qui apparaissent à intervalle r
  - Variation de température faible
  - 4 saisons
 
-### Caractéristiques descriptives
+## Caractéristiques descriptives
 
  - Etoiles.
  - Satellites.
