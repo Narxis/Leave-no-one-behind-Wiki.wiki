@@ -2,9 +2,7 @@
 
 Les cartes Planètes sont des cartes spéciales qui apparaissent à intervalle régulier. Elles ont des statistiques qui sont cachée aux joueurs, ils peuvent en révéler une partie contre des points de détection attribué par le scanner.
  
-### Les statistiques :
-
-(mettre des boss sur les planètes ??)
+## Les statistiques :
 
 ### Oxygène:
 
@@ -66,14 +64,14 @@ Les cartes Planètes sont des cartes spéciales qui apparaissent à intervalle r
 
 ### Climat ou autre évènement naturel:
 
- - Noyau instable (activité tectonique élevée) (pair)
- - Pluie acide (impair)
- - Jour permanent (pair)
- - Tempêtes permanentes (impair)
- - Cycle jour/nuit équilibré (pair)
- - Marée (impair)
- - Variation de température faible (pair)
- - 4 saisons (impair)
+ - Noyau instable
+ - Pluie acide 
+ - Jour permanent
+ - Tempêtes permanentes
+ - Cycle jour/nuit équilibré
+ - Marée 
+ - Variation de température faible
+ - 4 saisons
 
 ### Caractéristiques descriptives
 
