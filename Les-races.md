@@ -1,4 +1,4 @@
-Les races:
+# Les races:
 
 **<ins>Système 5-h34(d) :</ins>**
 
@@ -77,3 +77,5 @@ Les races:
         bonnes avo-cat-es.
         Les Nek-Airs apprécient l’humour des Nek-Terres mais ne se rendent
         pas compte qu’ils sont sérieux.
+
+### Tableau des statistiques
