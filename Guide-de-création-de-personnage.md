@@ -1,12 +1,12 @@
 # Guide de création de personnage
 
-### Choisir son nom et sa race :
+### Choisir son nom et sa [race](https://github.com/Narxis/Leave-no-one-behind-Wiki/wiki/Les-races) :
 
 Pour créer son personnage il faut simplement choisir la race du personnage et le nom du personnage ( le maitre du jeu pourra par la suite appeler les joueurs par leur nom de personnage pour renforcer l’immersion).
 
 Le jeu propose une interface permettant de créer les personnages 1 à 1, l’ordre dans lequel les joueurs créent leur personnages n’influent pas le déroulement du jeu.
 
-Les joueurs peuvent trouver sur le Wiki une description de chaque race. Il est recommandé de le faire car le choix de la race peut avoir une influence dans certaine situation. 
+Les joueurs peuvent trouver sur le Wiki une description de chaque [race](https://github.com/Narxis/Leave-no-one-behind-Wiki/wiki/Les-races). Il est recommandé de le faire car le choix de la race peut avoir une influence dans certaine situation. 
 
 Les joueurs peuvent aussi utiliser les informations sur le Wiki pour adapter leur comportement pour mieux incarner leur personnage (exemple “race a” n’aime pas “race b” et deux joueurs choisissent un personnage de chaque race, ils peuvent simuler des disputes dans les phases de choix).
 
