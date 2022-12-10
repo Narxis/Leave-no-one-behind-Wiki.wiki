@@ -11,4 +11,5 @@ les fiches Joueurs Contiennent les informations liées aux personnages que les j
     - Ingénierie
     - Survie
     - Reconnaissance 
+    - Moral
  
