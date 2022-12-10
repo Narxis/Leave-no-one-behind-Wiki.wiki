@@ -18,7 +18,7 @@ Il est possible de se mettre d’accord pour faire des parties à thèmes où to
 
 Une fois les deux étapes précédentes réalisées le joueurs va pouvoir lancer des dés pour définir ses statistiques.
 
-Le nombre de dés lancer et la manière de lire le résultat dépends de la race du joueur ([Voir Wiki Répartitions des statistiques](https://github.com/Narxis/Leave-no-one-behind-Wiki/wiki/Les-races#tableau-des-statistiques)):
+Le nombre de dés lancer et la manière de lire le résultat dépends de la race du joueur ([Voir Wiki Tableau des statistiques](https://github.com/Narxis/Leave-no-one-behind-Wiki/wiki/Les-races#tableau-des-statistiques)):
 
 - Si le nombre affiché pour cette statistique est 0 alors le joueur lance un dés 50 et sa statistique est le résultat du dés auquel on ajoute 50.
 - Si le nombre affiché est +1 (ou -1) alors le joueurs lance 2 dés 50 et sa statistique est  le meilleur (le pire si -1 ) résultat entre les 2 dès auquel on ajoute 50.
