@@ -19,6 +19,8 @@ Les joueurs doivent coopérer pour se poser sur une planète habitable pour sauv
 
 
 
+***
+
 
 ### Déroulement de la partie :
 
@@ -39,10 +41,14 @@ Si c’est une carte planète il la lit à voix haute et annonce le nombre de po
 4) Si les joueurs quittent la planète, et que ce n’est pas la dernière la partie continue. 
 
 
+***
+
 
 
 ### à quoi ressemble une partie (vide):
 
+
+***
 
 
 ### Fin du jeu:
@@ -51,6 +57,8 @@ Lorsque les joueurs se posent sur la planète qui hébergera l’humanité une s
 
 Le jeu va ensuite calculer le score des joueurs qui mettra fin à la partie. 
 
+
+***
 
 
 
@@ -65,6 +73,9 @@ Le jeux calcule le score des joueurs suivant plusieurs critères :
 - la durée de la partie
 
 Plus ces valeurs sont grandes plus le score est haut.
+
+***
+
 
 Carte:
 
