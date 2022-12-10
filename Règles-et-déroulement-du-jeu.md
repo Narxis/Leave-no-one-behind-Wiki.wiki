@@ -4,6 +4,9 @@
 
 Les joueurs doivent coopérer pour se poser sur une planète habitable pour sauver l’humanité. 
 
+
+
+
 ### Avant le jeu :
 
 1) Définir qui serra le Maitre du jeu, il doit pouvoir diffuser aux autres joueurs son  écran qui affichera le jeu pour tout les participants. Il devra expliquer les règles de déroulement de partie et de création de personnage aux joueurs. Le maitre du jeu peut lire le guide du bon maitre du jeu (cf: Guide du maitre du jeu)
@@ -13,6 +16,9 @@ Les joueurs doivent coopérer pour se poser sur une planète habitable pour sauv
 3) Les joueurs doivent décider de la composition du deck de carte (Ceci définira la longueur maximale de la partie).
 
 4) Les joueurs donnent un nom a leur vaisseau et la partie commence.
+
+
+
 
 ### Déroulement de la partie :
 
@@ -32,13 +38,21 @@ Si c’est une carte planète il la lit à voix haute et annonce le nombre de po
 
 4) Si les joueurs quittent la planète, et que ce n’est pas la dernière la partie continue. 
 
+
+
+
 ### à quoi ressemble une partie (vide):
+
+
 
 ### Fin du jeu:
 
 Lorsque les joueurs se posent sur la planète qui hébergera l’humanité une succession de message sera affiché à l’écran. Le maitre du jeu doit les lire, ces messages décrivent la situation et les joueurs n’ont plus la possibilités d’interférer avec les évènements.
 
 Le jeu va ensuite calculer le score des joueurs qui mettra fin à la partie. 
+
+
+
 
 ### Comment avoir un meilleur score :
 
