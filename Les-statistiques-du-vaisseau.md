@@ -61,7 +61,7 @@ Donne 2 points tout les 16%  et donne 2 points de plus avec n/16 chance si on a 
 
 (Donne 12 Points de détection si on est entre 96 et 100 %)
 
-Si on est à 66% alors 8 points seront offert et on a 2/16 d’avoir 2 points de plus.
+Si l'état du scanner est à 66% alors 8 points seront offert et les joueurs ont 2/16 chances d’avoir 2 points de plus.
 
-Avec ces points de détections les joueurs pourront choisir quels stats apparaitra sur la carte planète, les stats ont des coûts différents.
+Avec ces points de détections les joueurs pourront choisir quels statistiques apparaitra sur la carte planète, ces statistiques peuvent avoir des coûts différents.
 
