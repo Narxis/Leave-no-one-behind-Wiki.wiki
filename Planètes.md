@@ -1,7 +1,12 @@
 ### Planètes
 
 Les cartes Planètes sont des cartes spéciales qui apparaissent à intervalle régulier. Elles ont des statistiques qui sont cachée aux joueurs, ils peuvent en révéler une partie contre des points de détection attribué par le scanner.
- 
+
+### Fonctionnement:
+
+Les joueurs peuvent décider de poser leur vaisseau sur la planète. Cette action mets fin à la partie, les joueurs obtiennent un score final en fonction de la planète et de l'état du vaisseau.
+Si les joueurs ne se posent pas sur la planète, la partie continue jusqu'à ce que les joueurs se posent sur une planètes ( la dernière carte évènement est toujours une carte planète).
+  
 ## Les statistiques :
 
 ### Oxygène:
