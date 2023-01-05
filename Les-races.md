@@ -31,7 +31,8 @@
     - Peuple fungus amazone grandissant grâce au procédé de mycose, elles sont
     toutes reliées entre elles par un mycélium cosmique. Elles ont un dialecte
     réduit à quelques son du type “Grlrlgrllrg”. Elles sont terrifiées par les
-    araignées mycophiles.
+    araignées mycophiles. Elles se reproduisent par le procédé de "mycose", elles 
+    relâchent des spores qui peuvent germer et donner naissance à de nouvelles Ygrl.
 
 - Les Shrymps :
     - Race de fourmis cyborgs qui idolâtre les Ygrl, ils forment leurs citées autour
