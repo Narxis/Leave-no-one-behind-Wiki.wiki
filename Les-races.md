@@ -28,7 +28,7 @@
 **<ins>Système W33-BZ(1) :</ins>**
 
 - Les Ygrl :
-    - Peuple fungus amazone grandissant grâce au procédé de mycose, elles sont
+    - Peuple fungus amazone, elles sont
     toutes reliées entre elles par un mycélium cosmique. Elles ont un dialecte
     réduit à quelques son du type “Grlrlgrllrg”. Elles sont terrifiées par les
     araignées mycophiles. Elles se reproduisent par le procédé de "mycose", elles 
