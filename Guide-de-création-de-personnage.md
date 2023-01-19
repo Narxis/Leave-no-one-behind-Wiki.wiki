@@ -23,8 +23,6 @@ Le nombre de dés lancer et la manière de lire le résultat dépends de la race
 - Si le nombre affiché pour cette statistique est 0 alors le joueur lance un dés 50 et sa statistique est le résultat du dés auquel on ajoute 50.
 - Si le nombre affiché est +1 (ou -1) alors le joueurs lance 2 dés 50 et sa statistique est  le meilleur (le pire si -1 ) résultat entre les 2 dès auquel on ajoute 50.
 - Si le nombre affiché est +2 (ou -2) alors le joueurs lance 3 dés 50 et sa statistique est  le meilleur (le pire si -2 ) résultat entre les 3 dès auquel on ajoute 50.
- 
-***
 
 ## Définition des statistiques
 
