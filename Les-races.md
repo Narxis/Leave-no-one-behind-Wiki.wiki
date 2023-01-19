@@ -75,4 +75,4 @@
         pas compte qu’ils sont sérieux.
 
 ### Tableau des statistiques
-![Sans titre](https://user-images.githubusercontent.com/114857102/206864691-b7dc673f-d516-4b81-a8db-db98f94f3223.png)
+![stats](https://user-images.githubusercontent.com/114857102/213394593-de3dded1-87b8-4278-8b96-3580c06035bc.png)
