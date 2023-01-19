@@ -1,10 +1,9 @@
 
-### Neutres(link)
+### Neutres
+***
+
+### Positives
 
 ***
 
-### Positives(link)
-
-***
-
-### Negatives(link)
+### Negatives
