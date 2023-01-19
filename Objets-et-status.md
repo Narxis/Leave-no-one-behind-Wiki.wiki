@@ -50,6 +50,60 @@
 - Bouteille d’alcool :
     
     Une bouteille, elle vous sera peut être utile. En tout cas il est interdit de boire en conduisant, oui même un vaisseau autopiloté.
-    
 
+# Objets
+
+- Fronde-Fnek : 
+
+    Malgrès leur avancées technologique les Fneks préfèrent utiliser une fronde pour se battre. Généralement ces frondes sont fournies avec des boules puante qui libèrent un puissant concentré d'odeur de Fnek. 
+
+- Shrips® : 
+
+    Les Shrips® sont des chips goût crevette qui ont la forme de Shrymps, elle sont vendus dans toutes les stations-services de l'univers et ont le don de remonter le moral des Omphors qui en ont fait leur encas favoris.
+
+- L'armure en Kev-lard : 
+
+    L'armure en Kev-lard est une armure manufacturée uniquement en 4XL. Elle rend son utilisateur plus résistant mais limitant ses déplacement.
+
+- Pelotte de laine : 
+
+    Offir une pelotte de laine à un Nek lui remonte le moral.
+
+- Tazer-cosmique : 
+
+    Un tazer créer par le "prefet Dimalou" adapté à la physionomie des Sylvs, il a besoin d'être rechargé après chaque utilisation.
+
+- "Glrglrlg" (ou Fouet tribal Ygrl) : 
+
+    Un fouet.
+
+- Shrymp Utility Campement Kit (ou "SUCK") : 
+
+    Le "SUCK" est un kit de survie pour fourmis-cyborg en environnement hostile ce kit contient : 
+   * Une corde
+   * Une lampe torche
+   * De la nourriture déshydraté 
+   * Un dictionnaire Ygrlien
+   * Une mèche de cheveux d'Ygrl
+   * Une lance (à échelle humaine ça ressemble plus à un cure-dent)
+
+- Massue Yorc :
+
+    Une massue en bois banal à l'exception d'un détail: seul un Yorc au cœur pur peut soulever cette massue, à part ça c'est juste un bout de bois.
+
+- Em-0 Droid : 
+
+    Un drone pouvant flotter dans les airs comme dans le vide permettant de retransmettre un retour vidéo à l'utilisateur en 64K 1440fps. La portée d'utilisation de se drone ne peut excéder 69m.
+
+- L'aku-tosswice : 
+
+    Créer à l'origine par le célèbre artisan Aku-tosswice est un objet qui se transmet d'Aku à Iku (à ne pas confondre avec Iku-tosswice qui se transmet d'Iku à embryon)
+    L'aku-tosswice possède plusieurs fonctionnalités:
+    * Un panel d'outils variés
+    * Un cure-dent
+    * Une montre-boussole (qui montre soit l'heure soit la direction, en fonction de l'heure actuelle)
+    * Un passeport
+    * Une boule puante Fnek (nécessite une fronde-Fnek)
+    * Une balle de revolver de Nek-terre (nécessite un revolver de Nek-terre)
+    * Un 
 
