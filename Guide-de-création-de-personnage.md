@@ -43,7 +43,7 @@
 <br>&nbsp;&nbsp;&nbsp;&nbsp; Cette statistique permet de faire des rolls augmentant les dégâts infligés par les mécanismes.
 <br>&nbsp;&nbsp;&nbsp;&nbsp; Cette statistique permet de faire des rolls réduisant les dégâts subis par les mécanismes.
 
-### &nbsp;&nbsp;&nbsp; Survie/defence
+### &nbsp;&nbsp;&nbsp; Survie/défense
 &nbsp;&nbsp;&nbsp;&nbsp; Permet de réaliser des actions défensives et/ou d'esquives.
 <br>&nbsp;&nbsp;&nbsp;&nbsp; Cette statistique permet de faire des rolls réduisant les dégâts subis.
 
