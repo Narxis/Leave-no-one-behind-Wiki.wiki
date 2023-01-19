@@ -2,77 +2,77 @@
 ## **<ins>Système 5-h34(d)</ins>**
 
 - Les Fneks
-    - Généralement on les reconnait à leur odeurs d’où la citation “sentir de la
-    fnek” ou “sentir le fnek” à ne pas confondre avec la fnak, leur grand réseau
-    de distribution d’armes nucléaires. Civilisation très ancienne et avancée
-    technologiquement, ils ont tout inventés sauf l’eau chaude et le fil a coupé le
-    beurre. Ils n’ont pas de nez et sont gouverner par “Néant - XVI”
-    Il est tabou de parler d’odeur avec les Fneks.
+    - Les Fnek sont des êtres humanoïdes intelligents et avancés technologiquement, mesurant en moyenne 1,80 m et parlant très vite.
+    <br>Ils n'ont pas de nez et ont une odeur corporelle forte à l'origine des expressions “sentir de la
+    fnek” ou “sentir le fnek”, il est cependant tabou de parler d'odeurs avec eux.
+    <br>Ils possèdent le plus grand réseau de distribution d'armes nucléaires de l'univers connu sous le nom de "la Fnak".
 
 - les Omphors
-    - Petits et gros aucune compétences physiques. ils sont persuadés de pouvoir
-    gagner contre n’importe qui (sauf les araignées )mais seulement en ligne. ils
-    ont tendance à citer des sources fausse pour prouver qu’ils ont raisons. Ils
-    pensent avoir toujours raison et sont persuadés d’avoir les capacités de
-    gouverner l’univers.
+    - Les Omphors sont de petits êtres obèses qui sont persuadés d'avoir raison dans toutes les situations. 
+      <br>Ils sont dépourvus de toute compétence physique, mais pensent pouvoir vaincre n'importe qui grâce à leur intelligence et leur 
+      capacité à argumenter en ligne. 
+      <br>Ils ont tendance à citer des sources fausses pour soutenir leur point de vue et pensent qu'ils ont le potentiel de gouverner l'univers entier.
+      <br>Leur seul point faible sont les araignées.
+      <br>Ils ne peuvent pas s'empecher de faire des blagues du type "Non-Bril" ou "Quoi-Feur".
 
 - Les Sylvs
-    - Créatures à l’apparence d’arbre. Leur chef “Sylv 1 dur-If” « le Grand
-    Monarque » et le préfet “Dimalou” «Gardien de la connaissance universel»
-    ont réussit à canaliser l’énergie cosmique qui ont permis le développement
-    du système 5-h34(d). Ils sont très appréciés (réciproquement) par les Nek-eaux
+    - Les Sylvs sont des êtres à l'apparence végétale, généralement de grande taille et à la peau recouverte d'écorce. 
+    Ils ont de longues feuilles comme cheveux et une pilosité dense et feuillue. 
+    <br>Cette apparence les rends très appréciés par les Nek-eaux.
+    <br>Ils sont connus pour leur intelligence exceptionnelle et leur sagesse, mais ils sont également reconnus pour leur lenteur dans leurs actions et 
+    leur prise de décision.
 
 ## **<ins>Système W33-BZ(1)</ins>**
 
 - Les Ygrl :
-    - Peuple fungus amazone, elles sont
-    toutes reliées entre elles par un mycélium cosmique. Elles ont un dialecte
-    réduit à quelques son du type “Grlrlgrllrg”. Elles sont terrifiées par les
-    araignées mycophiles. Elles se reproduisent par le procédé de "mycose", elles 
-    relâchent des spores qui peuvent germer et donner naissance à de nouvelles Ygrl.
-
+    - Les Ygrls sont une espèce de champignons humanoïdes, elles sont liées entre elles par un mycélium cosmique et parlent un dialecte composé de sons 
+      gutturaux. 
+      <br>Elles ont peur des araignées mycophiles.
+      <br> Les Ygrls se reproduisent par le procédé de "mycose" en libérant des spores qui peuvent germer et donner naissance à de nouvelles Ygrls.
 - Les Shrymps :
-    - Race de fourmis cyborgs qui idolâtre les Ygrl, ils forment leurs citées autour
-    d’une ygrl qu’ils vénère telle une divinité. Ils ont développé un alphabet
-    ygrlien pour les comprendre (cet alphabet n’est vraiment pas efficace, mais
-    ils sont persuadé qu’il l’est).
+    - Les Shrymps sont une race de fourmis cyborgs qui idolâtrent les Ygrl et construisent leurs cités autour d'elles. 
+    <br>Ils ont développé un alphabet Ygrl pour mieux comprendre leur divinité, bien que cet alphabet soit peu efficace. 
+    <br>Les Shrymps sont équipés d'implants cybernétiques qui leur permettent de mieux s'adapter à leur environnement et de mieux exécuter leurs tâches. 
+    <br>Ils sont très travailleurs et organisés, mais ils sont également très loyaux envers leur Ygrl divine et feront tout pour la protéger.
+
 
 - Les Aku :
-    - Race pacifique et philosophe, très hospitalière, mauvais pilote et mauvais
-    passager, dans leur tribu le chef est appelé le “Namatata”. Ils ont pas de
-    prénom et se font appeler par leur premier métier, les enfants sont appelés
-    les Iku.
+    - Les Aku sont une race de créatures humanoïdes ressemblant à des lézards. Ils sont connus pour leur nature pacifique et leur amour de la 
+      philosophie. 
+      <br>Ils sont également réputés pour être de mauvais pilotes et de mauvais passagers. 
+      <br>Ils n'ont pas de prénom et se font appeler par leur premier métier suivit de "Aku".
+      <br>Dans leur tribu, le chef est appelé le "Namatata" et les enfants sont appelés les "Iku"
 
 ## **<ins>Système ZZ-00</ins>**
 
 - Les Yorcs :
-    - êtres de petite taille généralement de couleur verte mais variable suivant leur
-    exposition aux ultra-violets. Ils sont bioluminescent mais seulement quand ils
-    sont éclairés. Ce sont généralement de bon utilisateur d’armes mais sont
-    faibles à mains nues.
-    Les Yorcs adorent l’odeur de Fnek.
+    - Les Yorcs sont une race d'êtres humanoïdes à l'apparence de canidés. 
+      Ils sont généralement de petite taille et ont des oreilles pointues. 
+      Leur peau est couverte de poils et leur couleur peut varier en fonction de leur exposition aux ultra-violets. 
+      Ils sont généralement de bons utilisateurs d'armes, mais sont faibles à "mains nues".
+      Ils ont un odorat très développé mais bizarrement ils aiment bien l'odeur de fnek.
 
 - Les Nek :
-    - Les Nek sont des créatures humanoïdes avec des oreilles de chats, ils se
-    différencies en 4 sous-races. Ils sont très agile.
+    - Les Neks sont des créatures humanoïdes avec des oreilles de chat. 
 
         - Nek-Eaux (F) :
-        Elles s’entendent très bien avec les Sylvs
+        Les Nek-Eau sont une race pacifique et gentille. 
+        <br>Elles apprécient la simplicité et sont amies avec les Sylvs.
+        <br>Elles sont souvent calmes et réfléchies, préférant éviter les conflits et chercher des solutions pacifiques aux problèmes.
 
         - Nek-Feux (M) :
-        ils sont jaloux des Sylvs car les Nek-Eaux sont trop proches d’eux
+        Ils ont un fort instinct de survie et sont prêts à tout pour protéger leur tribu et leur territoire. 
+        <br>Ils sont jaloux des sylvs en raison de leur relation pacifique avec les Nek-eau.
 
         - Nek-Terre (M) :
-        Ils ont leur propre religion, ils toquent aux portes des vaisseaux et
-        donnent des prospectus. Leur messie s’appelle le Saint Nek-Terre. Ils
-        sont en guerre religieuse contre les sylvs.
-
+        Ils passent beaucoup de temps à toquer aux portes de vaisseaux spatiaux et à distribuer des prospectus pour partager leur message avec le reste 
+        de l'univers. 
+        <br>Ils croient en un Messie nommé le Saint Nek-Terre qui guidera leur peuple vers la lumière. 
+        <br>Ils sont généralement pacifiques et bienveillants, mais peuvent être très têtus dans leur croyance en leur religion.
         - Nek-Air (F) :
-        Contrairement aux Nek-Terre qui se basent sur la religion, Les Nek-Airs
-        ont une préférence pour la logique et la science, elles sont de très
-        bonnes avo-cat-es.
-        Les Nek-Airs apprécient l’humour des Nek-Terres mais ne se rendent
-        pas compte qu’ils sont sérieux.
+        Les Nek-Airs sont de genre féminin et sont particulièrement intelligentes et logiques. 
+        <br>Elles sont également de bonnes avo-cat-es et apprécient l'humour des Nek-Terres, même si elles ne se rendent pas compte que ces derniers sont sérieux.
 
+            
 ### Tableau des statistiques
 ![Stats](https://user-images.githubusercontent.com/97708143/213405462-216a7333-2567-4fe4-b0a4-c015a5874260.png)
