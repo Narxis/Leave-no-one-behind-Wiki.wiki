@@ -1,15 +1,15 @@
-### Planètes
+# Carte
 
-Les cartes Planètes sont des cartes spéciales qui apparaissent à intervalle régulier. Elles ont des statistiques qui sont cachée aux joueurs, ils peuvent en révéler une partie contre des points de détection attribué par le scanner.
+&nbsp;&nbsp;&nbsp;&nbsp; Les cartes Planètes sont des cartes spéciales qui apparaissent à intervalle régulier. Elles ont des statistiques qui sont cachée aux joueurs, ils peuvent en révéler une partie contre des points de détection attribué par le scanner.
 
-### Fonctionnement:
+## Fonctionnement
 
-Les joueurs peuvent décider de poser leur vaisseau sur la planète. Cette action mets fin à la partie, les joueurs obtiennent un score final en fonction de la planète et de l'état du vaisseau.
+&nbsp;&nbsp;&nbsp;&nbsp; Les joueurs peuvent décider de poser leur vaisseau sur la planète. Cette action mets fin à la partie, les joueurs obtiennent un score final en fonction de la planète et de l'état du vaisseau.
 Si les joueurs ne se posent pas sur la planète, la partie continue jusqu'à ce que les joueurs se posent sur une planètes ( la dernière carte évènement est toujours une carte planète).
   
-## Les statistiques :
+## Les statistiques
 
-### Oxygène:
+### Oxygène
 
 - Air non respirable.
 - Air Toxique.
@@ -18,7 +18,7 @@ Si les joueurs ne se posent pas sur la planète, la partie continue jusqu'à ce 
 - Air sain.
 - Air pur.
 
-### Gravité:
+### Gravité
 
 - Extrême.
 - Forte.
@@ -37,7 +37,7 @@ Si les joueurs ne se posent pas sur la planète, la partie continue jusqu'à ce 
 - Mers. (gelée) 
 - Océans. (gelée) 
 
-### Ressources:
+### Ressources
 
 
 - Aucune.
@@ -46,7 +46,7 @@ Si les joueurs ne se posent pas sur la planète, la partie continue jusqu'à ce 
 - Présence de Minerais Rare et communs.
 - Abondance.
 
-### Faune, flores :
+### Faune, flores
 
 - Présence de plantes :
     - Absence
@@ -67,7 +67,7 @@ Si les joueurs ne se posent pas sur la planète, la partie continue jusqu'à ce 
     - Moderne pacifique
     - Futuriste pacifique
 
-### Climat ou autre évènement naturel:
+### Climat ou autre évènement naturel
 
  - Noyau instable
  - Pluie acide 
