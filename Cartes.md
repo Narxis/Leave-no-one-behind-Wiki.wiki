@@ -1,4 +1,4 @@
 Liste des cartes 
->Neutre
->Positive
->Negative
+Neutres
+Positives
+Negatives
