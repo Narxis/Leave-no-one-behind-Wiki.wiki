@@ -26,7 +26,7 @@ Le nombre de dés lancer et la manière de lire le résultat dépends de la race
  
 ***
 
-# Définition des statistiques
+## Définition des statistiques
 
 * Combat/offense:
 <br>&nbsp;&nbsp;&nbsp;&nbsp; Permet de réaliser des actions offensives et/ou nécessitant la force physique.
