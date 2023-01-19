@@ -1,5 +1,5 @@
 
-## **<ins>Système 5-h34(d) :</ins>**
+## **<ins>Système 5-h34(d)</ins>**
 
 - Les Fneks
     - Généralement on les reconnait à leur odeurs d’où la citation “sentir de la
@@ -22,7 +22,7 @@
     ont réussit à canaliser l’énergie cosmique qui ont permis le développement
     du système 5-h34(d). Ils sont très appréciés (réciproquement) par les Nek-eaux
 
-## **<ins>Système W33-BZ(1) :</ins>**
+## **<ins>Système W33-BZ(1)</ins>**
 
 - Les Ygrl :
     - Peuple fungus amazone, elles sont
@@ -43,7 +43,7 @@
     prénom et se font appeler par leur premier métier, les enfants sont appelés
     les Iku.
 
-## **<ins>Système ZZ-00 :</ins>**
+## **<ins>Système ZZ-00</ins>**
 
 - Les Yorcs :
     - êtres de petite taille généralement de couleur verte mais variable suivant leur
