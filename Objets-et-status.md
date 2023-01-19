@@ -87,14 +87,6 @@
    * Une mèche de cheveux d'Ygrl
    * Une lance (à échelle humaine ça ressemble plus à un cure-dent)
 
-- Massue Yorc :
-
-    Une massue en bois banal à l'exception d'un détail: seul un Yorc au cœur pur peut soulever cette massue, à part ça c'est juste un bout de bois.
-
-- Em-0 Droid : 
-
-    Un drone pouvant flotter dans les airs comme dans le vide permettant de retransmettre un retour vidéo à l'utilisateur en 64K 1440fps. La portée d'utilisation de se drone ne peut excéder 69m.
-
 - L'aku-tosswice : 
 
     Créer à l'origine par le célèbre artisan Aku-tosswice est un objet qui se transmet d'Aku à Iku (à ne pas confondre avec Iku-tosswice qui se transmet d'Iku à embryon)
@@ -106,4 +98,18 @@
     * Une boule puante Fnek (nécessite une fronde-Fnek)
     * Une balle de revolver de Nek-terre (nécessite un revolver de Nek-terre)
     * Un 
+
+- Massue Yorc :
+
+    Une massue en bois banal à l'exception d'un détail: seul un Yorc au cœur pur peut soulever cette massue, à part ça c'est juste un bout de bois.
+
+- Filet Aquatique Paralysant (ou "FAP")
+
+    Le FAP est un projectile de conception Nek-eau pouvant neutraliser temporairement une cible à distance.
+
+- Em-0 Droid : 
+
+    Un drone pouvant flotter dans les airs comme dans le vide permettant de retransmettre un retour vidéo à l'utilisateur en 64K 1440fps. La portée d'utilisation de se drone ne peut excéder 69m.
+
+
 
