@@ -58,6 +58,7 @@
 
    * Le moral d'un joueur diminue si celui-ci a essayé d'empêcher le vaisseau de subir des dégâts mais a échoué.
    * Les dégâts subis par le vaisseau impactent le moral du/des joueur(s) l'ayant causé.
+   * La perte d'humain fait diminuer le moral
    * Le choix 'ne rien faire' fait perdre du moral à tout l'équipage.
    * Les dégâts subis en combat affectent le moral du/des joueur(s) ciblé(s).
    * Certaines cartes diminuent le moral.
