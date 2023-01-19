@@ -1,4 +1,4 @@
-## Choisir son nom et sa [race](https://github.com/Narxis/Leave-no-one-behind-Wiki/wiki/Les-races) :
+### Choisir son nom et sa [race](https://github.com/Narxis/Leave-no-one-behind-Wiki/wiki/Les-races) :
 
 Pour créer son personnage il faut simplement choisir la race du personnage et le nom du personnage ( le maitre du jeu pourra par la suite appeler les joueurs par leur nom de personnage pour renforcer l’immersion).
 
@@ -12,7 +12,7 @@ Rentrer dans la peau de son personnage rendra la partie plus amusante pour tout 
 
 Il est possible de se mettre d’accord pour faire des parties à thèmes où tout les joueurs choisissent la même races par exemple.
 
-## Les statistiques :
+### Les statistiques :
 
 Une fois les deux étapes précédentes réalisées le joueurs va pouvoir lancer des dés pour définir ses statistiques.
 
@@ -26,7 +26,7 @@ Le nombre de dés lancer et la manière de lire le résultat dépends de la race
  
 ***
 
-### Définition des statistiques
+## Définition des statistiques
 
 * Combat/offense:
 <br>&nbsp;&nbsp;&nbsp;&nbsp; Permet de réaliser des actions offensives et/ou nécessitant la force physique.
