@@ -81,3 +81,17 @@
 
 ### Tableau des statistiques
 ![Sans titre](https://user-images.githubusercontent.com/114857102/206864691-b7dc673f-d516-4b81-a8db-db98f94f3223.png)
+
+### Statistiques:
+
+* Combat:
+    
+* Pilotage:
+
+* Ingénierie:
+
+* Survie:
+
+* Reconnaissance:
+
+* Moral:
