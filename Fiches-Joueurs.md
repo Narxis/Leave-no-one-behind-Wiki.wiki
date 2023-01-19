@@ -1,4 +1,4 @@
-## Contenu :
+## Contenu
 
 &nbsp;&nbsp;&nbsp; Les fiches Joueurs Contiennent les informations liées aux personnages que les joueurs incarnent, ces informations sont :
 
@@ -13,11 +13,11 @@
     - [Reconnaissance ](https://github.com/Narxis/Leave-no-one-behind-Wiki/wiki/Guide-de-cr%C3%A9ation-de-personnage#reconnaissance)
     - [Moral](https://github.com/Narxis/Leave-no-one-behind-Wiki/wiki/Guide-de-cr%C3%A9ation-de-personnage#moral)
  
-## Créations : 
+## Créations
 
 &nbsp;&nbsp;&nbsp; Les fiches sont créent en début de partie, chaque joueurs à une fiche, les statistiques sont tirées aléatoirement mais certaines classes ont une répartitions différentes des points obtenus. (Les classes ont toutes un nombre équivalent de bonus et de malus)
 
-## Utilisation : 
+## Utilisation
 
 &nbsp;&nbsp;&nbsp; Lors d'un évènement les joueurs devront effectuer des lancées de dés, et obtenir un score supérieur ou égal à 50, leur statistiques ont un impact sur les jets de dés.
 
