@@ -9,7 +9,7 @@
     - [Combat/offense](https://github.com/Narxis/Leave-no-one-behind-Wiki/wiki/Guide-de-cr%C3%A9ation-de-personnage#combatoffense)
     - [Pilotage](https://github.com/Narxis/Leave-no-one-behind-Wiki/wiki/Guide-de-cr%C3%A9ation-de-personnage#pilotage)
     - [Ingénierie](https://github.com/Narxis/Leave-no-one-behind-Wiki/wiki/Guide-de-cr%C3%A9ation-de-personnage#ing%C3%A9nierie)
-    - [Survie/defence](https://github.com/Narxis/Leave-no-one-behind-Wiki/wiki/Guide-de-cr%C3%A9ation-de-personnage#surviedefence)
+    - [Survie/défense](https://github.com/Narxis/Leave-no-one-behind-Wiki/wiki/Guide-de-cr%C3%A9ation-de-personnage#surviedefence)
     - [Reconnaissance ](https://github.com/Narxis/Leave-no-one-behind-Wiki/wiki/Guide-de-cr%C3%A9ation-de-personnage#reconnaissance)
     - [Moral](https://github.com/Narxis/Leave-no-one-behind-Wiki/wiki/Guide-de-cr%C3%A9ation-de-personnage#moral)
  
