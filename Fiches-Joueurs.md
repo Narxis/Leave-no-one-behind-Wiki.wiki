@@ -4,14 +4,14 @@ les fiches Joueurs Contiennent les informations liées aux personnages que les j
 
 - Le nom
 - [La race](https://github.com/Narxis/Leave-no-one-behind-Wiki/wiki/Les-races)
-- Les caractéristiques :
+- [Les caractéristiques](https://github.com/Narxis/Leave-no-one-behind-Wiki/wiki/Guide-de-cr%C3%A9ation-de-personnage#d%C3%A9finition-des-statistiques)
     
-    - Combat
-    - Pilotage
-    - Ingénierie
-    - Survie
-    - Reconnaissance 
-    - Moral
+    - [Combat/offense](https://github.com/Narxis/Leave-no-one-behind-Wiki/wiki/Guide-de-cr%C3%A9ation-de-personnage#combatoffense)
+    - [Pilotage](https://github.com/Narxis/Leave-no-one-behind-Wiki/wiki/Guide-de-cr%C3%A9ation-de-personnage#pilotage)
+    - [Ingénierie](https://github.com/Narxis/Leave-no-one-behind-Wiki/wiki/Guide-de-cr%C3%A9ation-de-personnage#ing%C3%A9nierie)
+    - [Survie/defence](https://github.com/Narxis/Leave-no-one-behind-Wiki/wiki/Guide-de-cr%C3%A9ation-de-personnage#surviedefence)
+    - [Reconnaissance ](https://github.com/Narxis/Leave-no-one-behind-Wiki/wiki/Guide-de-cr%C3%A9ation-de-personnage#reconnaissance)
+    - [Moral](https://github.com/Narxis/Leave-no-one-behind-Wiki/wiki/Guide-de-cr%C3%A9ation-de-personnage#moral)
  
 ### Créations : 
 
