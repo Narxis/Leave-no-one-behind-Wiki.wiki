@@ -107,6 +107,8 @@
 
     Le FAP est un projectile de conception Nek-eau pouvant neutraliser temporairement une cible à distance.
 
+- 
+
 - Em-0 Droid : 
 
     Un drone pouvant flotter dans les airs comme dans le vide permettant de retransmettre un retour vidéo à l'utilisateur en 64K 1440fps. La portée d'utilisation de se drone ne peut excéder 69m.
