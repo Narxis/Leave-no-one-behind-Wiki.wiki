@@ -1,6 +1,4 @@
-# statuts et consommables
-
-Status :
+# Status
 
 - Blackout des systèmes de détection :
     
@@ -23,7 +21,7 @@ Status :
     le moral des joueurs est modifié en fonction de leur capacité intellectuelles  (différentes entres chaque races).
     
 
-Consommables :
+# Consommables
 
 - Outil de réparation :
     
