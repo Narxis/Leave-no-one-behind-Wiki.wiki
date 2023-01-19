@@ -68,7 +68,7 @@
         sont en guerre religieuse contre les sylvs.
 
         - Nek-Air (F) :
-        Contrairement aux Nek-Terre qui se base sur le religion, Les Nek-Airs
+        Contrairement aux Nek-Terre qui se basent sur la religion, Les Nek-Airs
         ont une préférence pour la logique et la science, elles sont de très
         bonnes avo-cat-es.
         Les Nek-Airs apprécient l’humour des Nek-Terres mais ne se rendent
