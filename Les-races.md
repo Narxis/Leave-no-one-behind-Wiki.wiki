@@ -1,6 +1,5 @@
-# Les races:
 
-**<ins>Système 5-h34(d) :</ins>**
+## **<ins>Système 5-h34(d) :</ins>**
 
 - Les Fneks
     - Généralement on les reconnait à leur odeurs d’où la citation “sentir de la
@@ -25,7 +24,7 @@
 
 -----------------------------------------------------------------------------------
 
-**<ins>Système W33-BZ(1) :</ins>**
+## **<ins>Système W33-BZ(1) :</ins>**
 
 - Les Ygrl :
     - Peuple fungus amazone, elles sont
@@ -48,7 +47,7 @@
 
 -----------------------------------------------------------------------------------
 
-**<ins>Système ZZ-00 :</ins>**
+## **<ins>Système ZZ-00 :</ins>**
 
 - Les Yorcs :
     - êtres de petite taille généralement de couleur verte mais variable suivant leur
