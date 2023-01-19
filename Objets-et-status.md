@@ -96,7 +96,7 @@
     * Une montre-boussole (qui montre soit l'heure soit la direction, en fonction de l'heure actuelle)
     * Un passeport
     * Une boule puante Fnek (nécessite une fronde-Fnek)
-    * Une balle de revolver de Nek-terre (nécessite un revolver de Nek-terre)
+    * Une balle de Nek-k47 (nécessite un Nek-k47)
     * Un 
 
 - Massue Yorc :
@@ -107,7 +107,17 @@
 
     Le FAP est un projectile de conception Nek-eau pouvant neutraliser temporairement une cible à distance.
 
-- 
+- Projectiles éjectables à combustion exothermique (ou "PEACE")
+
+    - Les PEACE sont des dagues de lancé utilisant la chaleur corporel des Nek-feu pour accélérer vers sa cible.
+
+- Nek'ronomicon
+
+    - Le Nek'ronomicon est un recueil religieux de Nek-terre, mais comme il n'y a pas grand chose d'écrit dedans il comporte un double fond dans lequel on peut y stocker des objets. 
+
+- Nek-k47
+
+    - Le Nek-k47 est un revolver suffisamment petit pour être contenu dans le double fond d'un livre sans importance particulière.
 
 - Em-0 Droid : 
 
