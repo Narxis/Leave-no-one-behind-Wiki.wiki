@@ -22,8 +22,6 @@
     ont réussit à canaliser l’énergie cosmique qui ont permis le développement
     du système 5-h34(d). Ils sont très appréciés (réciproquement) par les Nek-eaux
 
------------------------------------------------------------------------------------
-
 ## **<ins>Système W33-BZ(1) :</ins>**
 
 - Les Ygrl :
@@ -44,8 +42,6 @@
     passager, dans leur tribu le chef est appelé le “Namatata”. Ils ont pas de
     prénom et se font appeler par leur premier métier, les enfants sont appelés
     les Iku.
-
------------------------------------------------------------------------------------
 
 ## **<ins>Système ZZ-00 :</ins>**
 
