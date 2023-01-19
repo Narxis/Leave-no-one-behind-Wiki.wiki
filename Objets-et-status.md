@@ -91,13 +91,13 @@
 
     Créer à l'origine par le célèbre artisan Aku-tosswice est un objet qui se transmet d'Aku à Iku (à ne pas confondre avec Iku-tosswice qui se transmet d'Iku à embryon)
     L'aku-tosswice possède plusieurs fonctionnalités:
-    * Un panel d'outils variés
+    * Un panel d'outils de maintenance variés
+    * Une boule puante Fnek (nécessite une fronde-Fnek)
+    * Un paquet de Shrips®
     * Un cure-dent
     * Une montre-boussole (qui montre soit l'heure soit la direction, en fonction de l'heure actuelle)
     * Un passeport
-    * Une boule puante Fnek (nécessite une fronde-Fnek)
     * Une balle de Nek-k47 (nécessite un Nek-k47)
-    * Un 
 
 - Massue Yorc :
 
