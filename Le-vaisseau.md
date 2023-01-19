@@ -57,7 +57,7 @@ Ces modules n’auront une importance que pour la fin de la partie, après avoir
 
 &nbsp;&nbsp;&nbsp; Avec ces points de détections les joueurs pourront choisir quels statistiques apparaitra sur la carte planète, ces statistiques peuvent avoir des coûts différents.
 
-## Descriptif 
+# Descriptif 
 
 
 &nbsp;&nbsp;&nbsp; Vaisseau type “PLUGS” (Pretty Looking and Ultimately Glorious Ships)  manufacturé par l ”Organization Legaly Independent” ( l’OLI ) dans le but de sauver un maximum d’êtres humains de la  69<sup>e </sup> guerre d’autodestruction terrienne à échelle cosmique opposant l’”Unbound Strategic Alliance” ( USA ) et la “Joyful army of Protestants and Nutritionnists” ( JAPAN ).
