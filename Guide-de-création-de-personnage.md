@@ -1,28 +1,28 @@
 # Choisir son nom et sa [race](https://github.com/Narxis/Leave-no-one-behind-Wiki/wiki/Les-races) :
 
-Pour créer son personnage il faut simplement choisir la race du personnage et le nom du personnage ( le maitre du jeu pourra par la suite appeler les joueurs par leur nom de personnage pour renforcer l’immersion).
+&nbsp;&nbsp;&nbsp; Pour créer son personnage il faut simplement choisir la race du personnage et le nom du personnage ( le maitre du jeu pourra par la suite appeler les joueurs par leur nom de personnage pour renforcer l’immersion).
 
-Le jeu propose une interface permettant de créer les personnages 1 à 1, l’ordre dans lequel les joueurs créent leur personnages n’influent pas le déroulement du jeu.
+&nbsp;&nbsp;&nbsp; Le jeu propose une interface permettant de créer les personnages 1 à 1, l’ordre dans lequel les joueurs créent leur personnages n’influent pas le déroulement du jeu.
 
-Les joueurs peuvent trouver sur le Wiki une description de chaque [race](https://github.com/Narxis/Leave-no-one-behind-Wiki/wiki/Les-races). Il est recommandé de le faire car le choix de la race peut avoir une influence dans certaine situation. 
+&nbsp;&nbsp;&nbsp; Les joueurs peuvent trouver sur le Wiki une description de chaque [race](https://github.com/Narxis/Leave-no-one-behind-Wiki/wiki/Les-races). Il est recommandé de le faire car le choix de la race peut avoir une influence dans certaine situation. 
 
-Les joueurs peuvent aussi utiliser les informations sur le Wiki pour adapter leur comportement pour mieux incarner leur personnage (exemple “race a” n’aime pas “race b” et deux joueurs choisissent un personnage de chaque race, ils peuvent simuler des disputes dans les phases de choix).
+&nbsp;&nbsp;&nbsp; Les joueurs peuvent aussi utiliser les informations sur le Wiki pour adapter leur comportement pour mieux incarner leur personnage (exemple “race a” n’aime pas “race b” et deux joueurs choisissent un personnage de chaque race, ils peuvent simuler des disputes dans les phases de choix).
 
-Rentrer dans la peau de son personnage rendra la partie plus amusante pour tout le monde !
+&nbsp;&nbsp;&nbsp; Rentrer dans la peau de son personnage rendra la partie plus amusante pour tout le monde !
 
-Il est possible de se mettre d’accord pour faire des parties à thèmes où tout les joueurs choisissent la même races par exemple.
+&nbsp;&nbsp;&nbsp; Il est possible de se mettre d’accord pour faire des parties à thèmes où tout les joueurs choisissent la même races par exemple.
 
 # Les statistiques :
 
-Une fois les deux étapes précédentes réalisées le joueurs va pouvoir lancer des dés pour définir ses statistiques.
+&nbsp;&nbsp;&nbsp; Une fois les deux étapes précédentes réalisées le joueurs va pouvoir lancer des dés pour définir ses statistiques.
 
-Les statistiques ne peuvent pas être négatives ou excéder 100.
+&nbsp;&nbsp;&nbsp; Les statistiques ne peuvent pas être négatives ou excéder 100.
 
-Le nombre de dés lancer et la manière de lire le résultat dépends de la race du joueur ([Voir Wiki Tableau des statistiques](https://github.com/Narxis/Leave-no-one-behind-Wiki/wiki/Les-races#tableau-des-statistiques)):
+&nbsp;&nbsp;&nbsp; Le nombre de dés lancer et la manière de lire le résultat dépends de la race du joueur ([Voir Wiki Tableau des statistiques](https://github.com/Narxis/Leave-no-one-behind-Wiki/wiki/Les-races#tableau-des-statistiques)):
 
-- Si le nombre affiché pour cette statistique est 0 alors le joueur lance un dés 50 et sa statistique est le résultat du dés auquel on ajoute 50.
-- Si le nombre affiché est +1 (ou -1) alors le joueurs lance 2 dés 50 et sa statistique est  le meilleur (le pire si -1 ) résultat entre les 2 dès auquel on ajoute 50.
-- Si le nombre affiché est +2 (ou -2) alors le joueurs lance 3 dés 50 et sa statistique est  le meilleur (le pire si -2 ) résultat entre les 3 dès auquel on ajoute 50.
+   - Si le nombre affiché pour cette statistique est 0 alors le joueur lance un dés 50 et sa statistique est le résultat du dés auquel on ajoute 50.
+   - Si le nombre affiché est +1 (ou -1) alors le joueurs lance 2 dés 50 et sa statistique est  le meilleur (le pire si -1 ) résultat entre les 2 dès auquel on ajoute 50.
+   - Si le nombre affiché est +2 (ou -2) alors le joueurs lance 3 dés 50 et sa statistique est  le meilleur (le pire si -2 ) résultat entre les 3 dès auquel on ajoute 50.
 
 ## Définition des statistiques
 
