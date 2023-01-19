@@ -1,6 +1,3 @@
-# Liste des cartes
-
-***
 
 ### Neutres(link)
 
