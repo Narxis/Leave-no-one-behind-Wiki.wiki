@@ -1,5 +1,3 @@
-## Neutres
-***
-## Positives
-***
-## Negatives
+# Neutres
+# Positives
+# Negatives
