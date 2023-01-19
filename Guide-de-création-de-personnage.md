@@ -26,30 +26,30 @@ Le nombre de dés lancer et la manière de lire le résultat dépends de la race
 
 ## Définition des statistiques
 
-* Combat/offense:
-<br>&nbsp;&nbsp;&nbsp;&nbsp; Permet de réaliser des actions offensives et/ou nécessitant la force physique.
+### Combat/offense:
+&nbsp;&nbsp;&nbsp;&nbsp; Permet de réaliser des actions offensives et/ou nécessitant la force physique.
 <br>&nbsp;&nbsp;&nbsp;&nbsp; Cette statistique permet de faire des rolls augmentant les dégâts infligés.
 
-* Pilotage:
-<br>&nbsp;&nbsp;&nbsp;&nbsp; Permet de réaliser des actions en rapport avec le pilotage du vaisseau et/ou le contrôle de dispositifs doté de la capacité de déplacement.
+### Pilotage:
+&nbsp;&nbsp;&nbsp;&nbsp; Permet de réaliser des actions en rapport avec le pilotage du vaisseau et/ou le contrôle de dispositifs doté de la capacité de déplacement.
 <br>&nbsp;&nbsp;&nbsp;&nbsp; Cette statistique permet de faire des rolls augmentant la réussite des manœuvres.
 
-* Ingénierie:
-<br>&nbsp;&nbsp;&nbsp;&nbsp; Permet de réaliser des actions nécessitant des connaissances techniques, mécaniques, électroniques.
+### Ingénierie:
+&nbsp;&nbsp;&nbsp;&nbsp; Permet de réaliser des actions nécessitant des connaissances techniques, mécaniques, électroniques.
 <br>&nbsp;&nbsp;&nbsp;&nbsp; Permet la compréhension du fonctionnement de certains objets/mécanismes/logiciels.
 <br>&nbsp;&nbsp;&nbsp;&nbsp; Cette statistique permet de faire des rolls augmentant les dégâts infligés par les mécanismes.
 <br>&nbsp;&nbsp;&nbsp;&nbsp; Cette statistique permet de faire des rolls réduisant les dégâts subis par les mécanismes.
 
-* Survie/defence:
-<br>&nbsp;&nbsp;&nbsp;&nbsp; Permet de réaliser des actions défensives et/ou d'esquives.
+### Survie/defence:
+&nbsp;&nbsp;&nbsp;&nbsp; Permet de réaliser des actions défensives et/ou d'esquives.
 <br>&nbsp;&nbsp;&nbsp;&nbsp; Cette statistique permet de faire des rolls réduisant les dégâts subis.
 
-* Reconnaissance:
-<br>&nbsp;&nbsp;&nbsp;&nbsp; Permet de réaliser des prises d'informations sur l'environnement proche.
+### Reconnaissance:
+&nbsp;&nbsp;&nbsp;&nbsp; Permet de réaliser des prises d'informations sur l'environnement proche.
 <br>&nbsp;&nbsp;&nbsp;&nbsp; Cette statistique permet de faire des rolls de perception sur un lieu ou un individu situé à portée de vue.
 
-* Moral:
-<br>&nbsp;&nbsp;&nbsp;&nbsp; Cette statistique ne peut pas être roll.
+### Moral:
+&nbsp;&nbsp;&nbsp;&nbsp; Cette statistique ne peut pas être roll.
 <br>&nbsp;&nbsp;&nbsp;&nbsp; Le moral impact la qualité des roll des joueurs (un moral élevé augmente les chances de faire un bon roll, alors qu'un moral bas les réduits.
 <br>&nbsp;&nbsp;&nbsp;&nbsp; En début de partie les joueurs commencent avec le moral à 100% et évolue au court de la partie en respectant les règles suivantes:
 
