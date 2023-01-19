@@ -78,7 +78,7 @@ Si les joueurs ne se posent pas sur la planète, la partie continue jusqu'à ce 
  - Variation de température faible
  - 4 saisons
 
-## Caractéristiques descriptives
+### Caractéristiques descriptives
 
  - Etoiles.
  - Satellites.
