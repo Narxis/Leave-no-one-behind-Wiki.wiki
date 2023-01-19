@@ -51,7 +51,7 @@ Le nombre de dés lancer et la manière de lire le résultat dépends de la race
 * Moral:
    Cette statistique ne peut pas être roll.
    Le moral impact la qualité des roll des joueurs (un moral élevé augmente les chances de faire un bon roll, alors qu'un moral bas les réduits.
-   En début de partie les joueurs commencent avec le moral à 100% et évolue au court de la partie en respectant les règles suivantes:
+   En début de partie les joueurs commencent avec le moral à 100% et évolue au court de la partie en respectant les règles suivantes
 
       Le moral d'un joueur diminue si celui-ci a essayé d'empêcher le vaisseau de subir des dégâts mais a échoué.
       Les dégâts subis par le vaisseau impactent le moral du/des joueur(s) l'ayant causé.
