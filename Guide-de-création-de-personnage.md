@@ -24,7 +24,7 @@
    - Si le nombre affiché est +1 (ou -1) alors le joueurs lance 2 dés 50 et sa statistique est  le meilleur (le pire si -1 ) résultat entre les 2 dès auquel on ajoute 50.
    - Si le nombre affiché est +2 (ou -2) alors le joueurs lance 3 dés 50 et sa statistique est  le meilleur (le pire si -2 ) résultat entre les 3 dès auquel on ajoute 50.
 
-&nbsp;&nbsp;&nbsp; ![stats](https://user-images.githubusercontent.com/114857102/213395253-9a8b8ccf-6aa9-4e82-8915-34c021669986.png)
+&nbsp;&nbsp;&nbsp; ![Stats](https://user-images.githubusercontent.com/97708143/213405462-216a7333-2567-4fe4-b0a4-c015a5874260.png)
 
 
 ## Définition des statistiques
