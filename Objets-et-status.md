@@ -54,6 +54,8 @@
 # Objets
 
 ## Starter
+Chaque membres de l'équipage de LNOB embarque dans le vaisseau avec des biens personnel 
+
 
 - Fronde-Fnek : 
 
