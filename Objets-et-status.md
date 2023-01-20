@@ -77,7 +77,7 @@
 
     Un fouet.
 
-- Shrymp Utility Campement Kit (ou "SUCK") : 
+- Shrymp Utility Campement Kit : 
 
     Le "SUCK" est un kit de survie pour fourmis-cyborg en environnement hostile ce kit contient : 
    * Une corde
@@ -103,7 +103,7 @@
 
     Une massue en bois banal à l'exception d'un détail: seul un Yorc au cœur pur peut soulever cette massue, à part ça c'est juste un bout de bois.
 
-- Filet Aquatique Paralysant (ou "FAP")
+- Filet Aquatique Paralysant
 
     Le FAP est un projectile de conception Nek-eau pouvant neutraliser temporairement une cible à distance.
 
