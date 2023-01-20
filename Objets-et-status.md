@@ -53,6 +53,8 @@
 
 # Objets
 
+## Starter
+
 - Fronde-Fnek : 
 
     Malgrès leur avancées technologique les Fneks préfèrent utiliser une fronde pour se battre. Généralement ces frondes sont fournies avec des boules puante qui libèrent un puissant concentré d'odeur de Fnek. 
@@ -123,5 +125,5 @@
 
     Un drone pouvant flotter dans les airs comme dans le vide permettant de retransmettre un retour vidéo à l'utilisateur en 64K 1440fps. La portée d'utilisation de se drone ne peut excéder 69m.
 
-
+## Pas-starter
 
