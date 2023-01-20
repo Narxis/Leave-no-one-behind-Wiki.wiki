@@ -109,11 +109,11 @@ Chaque membres de l'équipage de LNOB embarque dans le vaisseau avec des biens p
 
 - Filet Aquatique Paralysant
 
-    Le FAP est un projectile de conception Nek-eau pouvant neutraliser temporairement une cible à distance.
+    Le FAP est un projectile nektologique pouvant neutraliser temporairement une cible à distance.
 
 - Projectiles éjectables à combustion exothermique (ou "PEACE")
 
-    - Les PEACE sont des dagues de lancé utilisant la chaleur corporel des Nek-feu pour accélérer vers sa cible.
+    - Les PEACE sont des dagues  de lancé nektologiques utilisant la chaleur corporel des Nek-feu pour accélérer vers sa cible.
 
 - Nek'ronomicon
 
@@ -121,11 +121,35 @@ Chaque membres de l'équipage de LNOB embarque dans le vaisseau avec des biens p
 
 - Nek-k47
 
-    - Le Nek-k47 est un revolver suffisamment petit pour être contenu dans le double fond d'un livre sans importance particulière.
+    - Le Nek-k47 est un revolver nektologique suffisamment petit pour être contenu dans le double fond d'un livre sans importance particulière.
 
 - Em-0 Droid : 
 
-    Un drone pouvant flotter dans les airs comme dans le vide permettant de retransmettre un retour vidéo à l'utilisateur en 64K 1440fps. La portée d'utilisation de se drone ne peut excéder 69m.
+    Un drone nektologique pouvant flotter dans les airs comme dans le vide permettant de retransmettre un retour vidéo à l'utilisateur en 64K 1440fps. La portée d'utilisation de se drone ne peut excéder 69m.
 
-## Pas-starter
+## Item-pools
+### Electronique
+
+- Projecteur de bouclier personnel
+
+Le projecteur de bouclier personnel est une dispositif utilisant l'énergie cosmique permettant d'absorber un coup ou un projectile ciblant l'utilisateur.
+Le projecteur de bouclier personnel doit être rechargé en énergie cosmique avant de pouvoir être réutilisé.
+
+
+
+- Super sonic stars
+
+Le Super sonic stars est une arme non-léthale provoquant l'étourdissement chez l'entité ciblée. 
+Le Super sonic stars doit être rechargé en énergie cosmique avant de pouvoir être réutilisé.
+
+- 
+
+### Tribal
+
+### Bois
+
+### Nektologie
+
+### Livres
+
 
