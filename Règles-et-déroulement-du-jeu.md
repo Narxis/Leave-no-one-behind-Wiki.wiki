@@ -47,6 +47,7 @@ Si c’est une carte planète il la lit à voix haute et annonce le nombre de po
 
 ### à quoi ressemble une partie (vide):
 
+pas plus de 1 compagnon à la fois on peut faire le choix entre lequel on garde.
 
 ***
 
