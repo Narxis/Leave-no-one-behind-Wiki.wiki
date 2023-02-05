@@ -20,7 +20,7 @@
     Ils ont de longues feuilles comme cheveux et une pilosité dense et feuillue. 
     <br>Cette apparence les rends très appréciés par les Nek-eaux.
     <br>Ils sont connus pour leur intelligence exceptionnelle et leur sagesse, mais ils sont également reconnus pour leur lenteur dans leurs actions et 
-    leur prise de décision.
+    leur écriture illisible.
 
 ## **<ins>Système W33-BZ(1)</ins>**
 
