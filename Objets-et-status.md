@@ -16,11 +16,6 @@
     
     Une ou plusieurs statistiques des joueurs sont diminuée;
     
-- Bibliothécaire :
-    
-    le moral des joueurs est modifié en fonction de leur capacité intellectuelles  (différentes entres chaque races).
-    
-
 # Consommables
 
 - Outil de réparation :
