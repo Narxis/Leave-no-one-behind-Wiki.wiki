@@ -80,7 +80,7 @@ Les PLUGS sont aussi équipés d’une machine à glace.
 <br>
 <br>
 <br>
-<br>_(1)pour les années bissextiles se référé au manuel._
+<br>_(1)pour les années bissextiles se référer au manuel._
 <br>_(2)sauf sur matelas gonflables et la lave en fusion.(3)_
 <br>_(3)sauf si la lave est à plus de 21°C._
 
