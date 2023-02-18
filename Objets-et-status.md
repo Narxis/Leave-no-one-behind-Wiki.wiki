@@ -121,7 +121,7 @@ Chaque membres de l'équipage de LNOB embarque dans le vaisseau avec des biens p
 
 - Projectiles éjectables à combustion exothermique (ou "PEACE")
 
-    - Les PEACE sont des dagues  de lancé nektologiques utilisant la chaleur corporel des Nek-feu pour accélérer vers sa cible.
+    - Les PEACE sont des dagues  de lancer nektologiques utilisant la chaleur corporel des Nek-feu pour accélérer vers sa cible.
 
 ### Nek-terre
 
