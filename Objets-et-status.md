@@ -51,10 +51,13 @@
 ## Starter
 Chaque membres de l'équipage de LNOB embarque dans le vaisseau avec des biens personnel 
 
+### Fnek
 
 - Fronde-Fnek : 
 
     Malgrès leur avancées technologique les Fneks préfèrent utiliser une fronde pour se battre. Généralement ces frondes sont fournies avec des boules puante qui libèrent un puissant concentré d'odeur de Fnek. 
+
+### Omphor
 
 - Shrips® : 
 
@@ -64,6 +67,8 @@ Chaque membres de l'équipage de LNOB embarque dans le vaisseau avec des biens p
 
     L'armure en Kev-lard est une armure manufacturée uniquement en 4XL. Elle rend son utilisateur plus résistant mais limitant ses déplacement.
 
+### Sylv
+
 - Pelotte de laine : 
 
     Offir une pelotte de laine à un Nek lui remonte le moral.
@@ -72,9 +77,13 @@ Chaque membres de l'équipage de LNOB embarque dans le vaisseau avec des biens p
 
     Un tazer créer par le "prefet Dimalou" adapté à la physionomie des Sylvs, il a besoin d'être rechargé après chaque utilisation.
 
+### Ygrl
+
 - "Glrglrlg" (ou Fouet tribal Ygrl) : 
 
     Un fouet.
+
+### Shrymp
 
 - Shrymp Utility Campement Kit : 
 
@@ -85,6 +94,8 @@ Chaque membres de l'équipage de LNOB embarque dans le vaisseau avec des biens p
    * Un dictionnaire Ygrlien
    * Une mèche de cheveux d'Ygrl
    * Une lance (à échelle humaine ça ressemble plus à un cure-dent)
+
+### Aku
 
 - L'aku-tosswice : 
 
@@ -98,17 +109,25 @@ Chaque membres de l'équipage de LNOB embarque dans le vaisseau avec des biens p
     * Un passeport
     * Une balle de Nek-k47 (nécessite un Nek-k47)
 
+### Yorc
+
 - Massue Yorc :
 
     Une massue en bois banal à l'exception d'un détail: seul un Yorc au cœur pur peut soulever cette massue, à part ça c'est juste un bout de bois.
+
+### Nek-eau
 
 - Filet Aquatique Paralysant
 
     Le FAP est un projectile nektologique pouvant neutraliser temporairement une cible à distance.
 
+### Nek-feu
+
 - Projectiles éjectables à combustion exothermique (ou "PEACE")
 
     - Les PEACE sont des dagues  de lancé nektologiques utilisant la chaleur corporel des Nek-feu pour accélérer vers sa cible.
+
+### Nek-terre
 
 - Nek'ronomicon
 
@@ -117,6 +136,8 @@ Chaque membres de l'équipage de LNOB embarque dans le vaisseau avec des biens p
 - Nek-k47
 
     - Le Nek-k47 est un revolver nektologique suffisamment petit pour être contenu dans le double fond d'un livre sans importance particulière.
+
+### Nek-air
 
 - Em-0 Droid : 
 
