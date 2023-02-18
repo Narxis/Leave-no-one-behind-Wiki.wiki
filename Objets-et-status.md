@@ -26,10 +26,6 @@
     
     Vous avez trouvez un nouveau partenaire, il vous aidera jusqu’à la prochaine planète.
     
-- Nek-ronomicon :
-    
-    Un étrange livre qui semble avoir sa propre volonté. Avez-vous essayé de lui parler ?
-    
 - Drone :
     
     Le drone vous permet d’observer une planète de bien plus  prêt. Pratique si il vous manques des points de détections.
