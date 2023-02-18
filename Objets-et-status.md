@@ -14,7 +14,7 @@
     
 - Affaiblit :
     
-    Une ou plusieurs statistiques des joueurs sont diminuée;
+    Une ou plusieurs statistiques des joueurs sont diminuées;
     
 # Consommables
 
