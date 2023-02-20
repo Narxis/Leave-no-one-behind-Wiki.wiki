@@ -1,2 +1,2 @@
-Welcome to the Leave-no-one-behind-Wiki wiki!
+Welcome to the Leave no one behind wiki!
 
