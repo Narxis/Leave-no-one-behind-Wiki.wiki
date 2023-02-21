@@ -29,27 +29,28 @@
 
 ## Définition des statistiques
 
-### &nbsp;&nbsp;&nbsp; Combat/offense
+### &nbsp;&nbsp;&nbsp; Combat & Offense
 &nbsp;&nbsp;&nbsp;&nbsp; Permet de réaliser des actions offensives et/ou nécessitant la force physique.
 <br>&nbsp;&nbsp;&nbsp;&nbsp; Cette statistique permet de faire des rolls augmentant les dégâts infligés.
 
-### &nbsp;&nbsp;&nbsp; Pilotage
+### &nbsp;&nbsp;&nbsp; Pilotage & Dextérité 
 &nbsp;&nbsp;&nbsp;&nbsp; Permet de réaliser des actions en rapport avec le pilotage du vaisseau et/ou le contrôle de dispositifs doté de la capacité de déplacement.
+&nbsp;&nbsp;&nbsp;&nbsp; Permet de roll des actions nécessitant de l'agilité et/ou des gestes demandant de la précision.
 <br>&nbsp;&nbsp;&nbsp;&nbsp; Cette statistique permet de faire des rolls augmentant la réussite des manœuvres.
 
-### &nbsp;&nbsp;&nbsp; Ingénierie
+### &nbsp;&nbsp;&nbsp; Ingénierie & Intelligence
 &nbsp;&nbsp;&nbsp;&nbsp; Permet de réaliser des actions nécessitant des connaissances techniques, mécaniques, électroniques.
 <br>&nbsp;&nbsp;&nbsp;&nbsp; Permet la compréhension du fonctionnement de certains objets/mécanismes/logiciels.
 <br>&nbsp;&nbsp;&nbsp;&nbsp; Cette statistique permet de faire des rolls augmentant les dégâts infligés par les mécanismes.
 <br>&nbsp;&nbsp;&nbsp;&nbsp; Cette statistique permet de faire des rolls réduisant les dégâts subis par les mécanismes.
 
-### &nbsp;&nbsp;&nbsp; Survie/défense
-&nbsp;&nbsp;&nbsp;&nbsp; Permet de réaliser des actions défensives et/ou d'esquives.
+### &nbsp;&nbsp;&nbsp; Survie & Constitution
+&nbsp;&nbsp;&nbsp;&nbsp; Permet de réaliser des actions défensives et/ou utilisant la masse corporelle à des fin offensive ou défensive.
 <br>&nbsp;&nbsp;&nbsp;&nbsp; Cette statistique permet de faire des rolls réduisant les dégâts subis.
 
-### &nbsp;&nbsp;&nbsp; Reconnaissance
+### &nbsp;&nbsp;&nbsp; Perception & Charisme
 &nbsp;&nbsp;&nbsp;&nbsp; Permet de réaliser des prises d'informations sur l'environnement proche.
-<br>&nbsp;&nbsp;&nbsp;&nbsp; Cette statistique permet de faire des rolls de perception sur un lieu ou un individu situé à portée de vue.
+<br>&nbsp;&nbsp;&nbsp;&nbsp; Cette statistique permet de faire des rolls de perception sur un lieu ou un individu situé à portée de vue et de faire des rolls de persuasion/tromperie.
 
 ### &nbsp;&nbsp;&nbsp; Moral
 &nbsp;&nbsp;&nbsp;&nbsp; Cette statistique ne peut pas être roll.
