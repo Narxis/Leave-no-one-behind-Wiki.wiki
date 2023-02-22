@@ -35,6 +35,7 @@
 
 ### &nbsp;&nbsp;&nbsp; Pilotage & Dextérité 
 &nbsp;&nbsp;&nbsp;&nbsp; Permet de réaliser des actions en rapport avec le pilotage du vaisseau et/ou le contrôle de dispositifs doté de la capacité de déplacement.
+
 &nbsp;&nbsp;&nbsp;&nbsp; Permet de roll des actions nécessitant de l'agilité et/ou des gestes demandant de la précision.
 <br>&nbsp;&nbsp;&nbsp;&nbsp; Cette statistique permet de faire des rolls augmentant la réussite des manœuvres.
 
