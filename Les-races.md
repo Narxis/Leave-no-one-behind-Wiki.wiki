@@ -7,7 +7,7 @@
     fnek” ou “sentir le fnek”, il est cependant tabou de parler d'odeurs avec eux.
     <br>Ils possèdent le plus grand réseau de distribution d'armes nucléaires de l'univers connu sous le nom de "la Fnak".
 
-- les Omphors
+- Les Omphors
     - Les Omphors sont de petits êtres obèses qui sont persuadés d'avoir raison dans toutes les situations. 
       <br>Ils sont dépourvus de toute compétence physique, mais pensent pouvoir vaincre n'importe qui grâce à leur intelligence et leur 
       capacité à argumenter en ligne. 
