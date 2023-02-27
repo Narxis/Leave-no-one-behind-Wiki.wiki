@@ -75,4 +75,4 @@
 
             
 ### Tableau des statistiques
-![image](https://user-images.githubusercontent.com/97708143/220322111-5d2cc753-4fd3-43e2-b436-2d0cd3dc06af.png)
+![image](https://i.imgur.com/wtvMaIr.png)
