@@ -13,9 +13,9 @@ Les joueurs doivent coopérer pour se poser sur une planète habitable pour sauv
 
 2) Les joueurs créent leur personnages avec l’aide du maitre du jeu (voir section création de personnage)
 
-3) Les joueurs doivent décider de la composition du deck de carte (Ceci définira la longueur maximale de la partie).
+3) Les joueurs doivent décider de la composition du deck de carte (Ceci définira la longueur maximale de la partie). (WIP)
 
-4) Les joueurs donnent un nom a leur vaisseau et la partie commence.
+4) Les joueurs donnent un nom a leur vaisseau et la partie commence. (WIP)
 
 
 
